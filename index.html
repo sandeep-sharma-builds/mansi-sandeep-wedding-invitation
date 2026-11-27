@@ -42,15 +42,14 @@
     .hero-head:before{left:1px}.hero-head:after{right:1px;transform:scaleX(-1)}
     .lotus{display:block;width:39px;height:30px;margin:0 auto 3px;fill:none;stroke:var(--gold2);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
     .ganesh{font:500 13px/1.6 "Noto Serif Devanagari",serif;letter-spacing:.07em;color:var(--gold2)}
-    .overline{margin:11px 0 0;color:var(--gold2);font:600 9px/1.5 "DM Sans",Arial,sans-serif;letter-spacing:.29em;text-transform:uppercase}
+    .hindi-heading{margin:9px 0 0;color:#e9c986;font:500 21px/1.4 "Noto Serif Devanagari",serif;letter-spacing:.04em}
+    .overline{margin:2px 0 0;color:var(--gold2);font:600 9px/1.5 "DM Sans",Arial,sans-serif;letter-spacing:.29em;text-transform:uppercase}
     h1{margin:2px 0 0;font-size:clamp(63px,17vw,98px);font-style:italic;font-weight:400;letter-spacing:-.055em;line-height:.86;text-shadow:0 2px 16px #200b17}
     h1 span{display:block}
     h1 .amp{font-size:.39em;font-weight:400;font-style:normal;line-height:.85;color:var(--gold2);letter-spacing:0;margin:4px 0 0}
     .rule{display:flex;align-items:center;justify-content:center;gap:13px;margin:15px auto 9px;color:var(--gold2);font-size:15px;line-height:1}
     .rule:before,.rule:after{content:"";width:48px;height:1px;background:linear-gradient(90deg,transparent,var(--gold2))}
     .rule:after{transform:rotate(180deg)}
-    .wedding-date{margin:0;color:#f5e3c3;font:600 11px/1.6 "DM Sans",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-    .wedding-date strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;font-weight:600;letter-spacing:0;vertical-align:-3px;margin:0 2px}
     .art-frame{position:relative;margin:4px auto 0;max-width:500px;padding:6px;border:1px solid #dfbd7a;box-shadow:0 16px 30px #1a091866;background:#a87b4d}
     .art-frame:before{content:"";position:absolute;inset:2px;border:1px solid #43202a;pointer-events:none}
     .art-frame img{display:block;width:100%;height:auto}
@@ -61,7 +60,15 @@
     .verse{max-width:520px;margin:8px auto 5px;color:#6d2b38;font:500 clamp(15px,3.9vw,20px)/1.8 "Noto Serif Devanagari",serif}
     .verse span{display:block}
     .meaning{margin:0;color:#7e6b63;font-size:15px;font-style:italic;line-height:1.2}
-    .citation{margin:5px 0 0;color:#a37a47;font:600 9px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.09em}
+    .announcement{position:relative;padding:21px 26px 22px;text-align:center;background:radial-gradient(ellipse at 50% 0,#fffaf0,#f8f0df 80%);border-bottom:1px solid #cdb58d}
+    .announcement:before,.announcement:after{content:"✦";position:absolute;top:22px;color:#c39d60;font-size:12px}
+    .announcement:before{left:30px}.announcement:after{right:30px}
+    .invite-label{color:#9b7240;font:700 9px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+    .invite-copy{max-width:420px;margin:6px auto 15px;color:#5d3540;font-size:clamp(22px,5.6vw,28px);font-weight:500;line-height:1.08}
+    .featured-date{display:flex;justify-content:center;align-items:center;gap:13px;max-width:370px;margin:auto;padding:10px 0;border-top:1px solid #c9a977;border-bottom:1px solid #c9a977;text-align:left}
+    .featured-date .daynum{padding-right:13px;border-right:1px solid #c9a977;color:var(--wine);font-size:56px;font-weight:600;line-height:.85}
+    .featured-date time{display:block;color:var(--wine);font:700 11px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+    .featured-date span:last-child{display:block;color:#6c5b58;font-size:17px;font-weight:600;line-height:1.1;margin-top:4px}
     .celebrations{position:relative;padding:26px 24px 23px;background:radial-gradient(circle at 15% 5%,#fffaf0,#f8f0df 74%)}
     .celebrations:before,.celebrations:after{content:"";position:absolute;top:8px;bottom:8px;width:1px;background:#d6be94aa}
     .celebrations:before{left:11px}.celebrations:after{right:11px}
@@ -92,7 +99,7 @@
     footer{padding:12px 20px 15px;text-align:center;background:#101b2a;color:#d7bb85;font:600 9px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
     .music-btn{position:fixed;right:max(12px,calc((100vw - 605px)/2));bottom:12px;z-index:10;width:42px;height:42px;border:1px solid #e7ca91;border-radius:50%;background:#f5e2b8;color:var(--wine);box-shadow:0 4px 15px #0006;cursor:pointer;font-size:20px;line-height:1}
     .music-btn[aria-pressed="false"]{background:#fff8e9}
-    @media(max-width:375px){h1{font-size:62px}.wedding-date{font-size:10px;letter-spacing:.08em}.verse{font-size:14px}.event{font-size:17px}.celebrations{padding-left:21px;padding-right:21px}.event-day{grid-template-columns:56px 1fr;gap:9px}.day-seal strong{font-size:28px}}
+    @media(max-width:375px){h1{font-size:62px}.verse{font-size:14px}.event{font-size:17px}.celebrations{padding-left:21px;padding-right:21px}.event-day{grid-template-columns:56px 1fr;gap:9px}.day-seal strong{font-size:28px}.announcement{padding-left:20px;padding-right:20px}.featured-date time{font-size:10px}}
     @media(min-width:620px){.hero-head{padding-top:32px}.art-frame{margin-top:8px}.celebrations{padding-left:55px;padding-right:55px}.venue{padding-top:32px;padding-bottom:34px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
@@ -103,33 +110,37 @@
     <div class="hero-head">
       <svg class="lotus" viewBox="0 0 50 36" aria-hidden="true"><path d="M25 29C18 20 19 11 25 3c6 8 7 17 0 26ZM25 29C12 28 6 20 7 10c10 2 17 8 18 19ZM25 29c13-1 19-9 18-19-10 2-17 8-18 19ZM8 30c10 4 24 4 34 0M13 34h24"/></svg>
       <div class="ganesh" lang="hi">॥ श्री गणेशाय नमः ॥</div>
-      <p class="overline">Together with our families</p>
+      <p class="hindi-heading" lang="hi">मंगल परिणय</p>
+      <p class="overline">The wedding of</p>
       <h1 id="names"><span>Mansi</span><span class="amp">&amp;</span><span>Sandeep</span></h1>
       <div class="rule" aria-hidden="true">✦</div>
-      <p class="wedding-date">Saturday · <strong>12</strong> December 2026 · Faridabad</p>
     </div>
     <div class="art-frame"><img src="palace-miniature.webp" width="900" height="1350" alt="Miniature painting of an Indian bride and groom beneath an ornate palace doorway" fetchpriority="high"></div>
   </section>
   <section class="blessing" aria-label="Vedic wedding blessing">
     <span class="blessing-label">A blessing for our union</span>
     <p class="verse" lang="sa"><span>समञ्जन्तु विश्वे देवाः समापो हृदयानि नौ ।</span><span>सं मातरिश्वा सं धाता समु देष्ट्री दधातु नौ ॥</span></p>
-    <p class="meaning">May the divine powers join our hearts and our lives.</p>
-    <p class="citation">Ṛgveda 10.85.47</p>
+    <p class="meaning">May our hearts be joined, and may we be united.</p>
+  </section>
+  <section class="announcement" aria-label="Wedding invitation">
+    <span class="invite-label">With our families’ blessings</span>
+    <p class="invite-copy">We would be honoured to have you with us as we celebrate our wedding.</p>
+    <div class="featured-date"><span class="daynum" aria-hidden="true">12</span><div><time datetime="2026-12-12" aria-label="Saturday, 12 December 2026">Saturday · December 2026</time><span>Reception of Baraat · 6:30 PM</span></div></div>
   </section>
   <section class="celebrations" aria-labelledby="celebrations-title">
-    <div class="heading"><span class="eyebrow">Four days of joy</span><h2 id="celebrations-title">The celebrations</h2><p>We would be honoured to celebrate with you.</p></div>
+    <div class="heading"><span class="eyebrow">Four days of joy</span><h2 id="celebrations-title">The celebrations</h2></div>
     <div class="event-day"><div class="day-seal"><strong>10</strong><span>Dec</span></div><div class="program"><p class="program-head">Thursday</p><div class="event"><span>Lagan</span><time datetime="2026-12-10T09:00">9:00 AM</time></div></div></div>
     <div class="event-day"><div class="day-seal"><strong>11</strong><span>Dec</span></div><div class="program"><p class="program-head">Friday</p><div class="event"><span>Chawk Poojan</span><time datetime="2026-12-11T14:30">2:30 PM</time></div><div class="event"><span>Haldi</span><time datetime="2026-12-11T16:00">4:00 PM</time></div><div class="event"><span>Mehndi</span><time datetime="2026-12-11T18:00">6:00 PM</time></div></div></div>
     <div class="event-day"><div class="day-seal"><strong>12</strong><span>Dec</span></div><div class="program"><p class="program-head">Saturday</p><div class="event"><span>Reception of Baraat</span><time datetime="2026-12-12T18:30">6:30 PM</time></div><div class="event"><span>Dinner</span><time datetime="2026-12-12T20:30">8:30 PM</time></div></div></div>
     <div class="event-day"><div class="day-seal"><strong>13</strong><span>Dec</span></div><div class="program"><p class="program-head">Sunday</p><div class="event"><span>Doli</span><em>Taaron ki chhaon mein</em></div></div></div>
   </section>
   <section class="venue" aria-labelledby="venue-title">
-    <span class="eyebrow">We await you in Faridabad</span>
+    <span class="eyebrow">Wedding venue · Faridabad</span>
     <h2 id="venue-title">The gathering place</h2>
     <p class="venue-name">Khatir Grand</p>
     <address>Main Mathura Road, Bata Mod<br>Opp. Metro Pillar No. 844 · Faridabad, Haryana</address>
     <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Khatir%20Grand%20Banquet%2C%20Metro%20Pillar%20No.%20844%2C%20Sector%2011%2C%20Faridabad%2C%20Haryana" target="_blank" rel="noopener noreferrer">View on Google Maps ↗</a>
-    <p class="parents">With the blessings of<strong>Bindu &amp; Mahesh Bhardwaj<br>Bimla &amp; Ramdutt Sharma</strong></p>
+    <p class="parents">With the love and blessings of our parents<strong>Bindu &amp; Mahesh Bhardwaj<br>Bimla &amp; Ramdutt Sharma</strong></p>
   </section>
   <footer>Mansi &amp; Sandeep · 12 December 2026</footer>
 </main>
