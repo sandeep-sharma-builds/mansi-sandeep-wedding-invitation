@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>Mansi &amp; Sandeep — Share Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@500;600;700&family=Noto+Serif+Devanagari:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:1200px;height:630px;overflow:hidden;background:#3f1724;color:#fff8e8;font-family:"Cormorant Garamond",Georgia,serif}
+.card{position:relative;width:1200px;height:630px;display:grid;grid-template-columns:745px 455px;background:radial-gradient(circle at 28% 13%,#823443,#4b1b29 60%,#2a101c)}
+.card:before{content:"";position:absolute;inset:19px;border:1px solid #d7b57a;z-index:3;pointer-events:none}
+.card:after{content:"";position:absolute;inset:27px;border:1px solid #aa7e4c88;z-index:3;pointer-events:none}
+.left{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 50px 42px 80px}
+.left:before{content:"";position:absolute;inset:0;opacity:.25;background:repeating-linear-gradient(35deg,transparent 0 14px,#d7b17122 14px 15px,transparent 15px 32px),radial-gradient(circle,#f5cb8240 0 1px,transparent 2px);background-size:auto,24px 24px}
+.left>*{position:relative}
+.ganesh{font:500 21px/1.4 "Noto Serif Devanagari",serif;color:#ebcd91;letter-spacing:.06em;margin:0 0 22px}
+.kicker{font:700 15px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.28em;color:#e5bd81;margin:0 0 13px}
+h1{font-size:111px;font-style:italic;font-weight:400;letter-spacing:-.055em;line-height:.85;margin:0;text-shadow:0 3px 20px #1b0811}
+h1 span{display:block}
+h1 i{display:block;color:#e6c483;font-size:47px;line-height:.88;font-style:normal;margin:12px 0}
+.rule{display:flex;align-items:center;gap:14px;margin:24px 0 16px;color:#e6c483;font-size:17px}.rule:before,.rule:after{content:"";width:75px;height:1px;background:linear-gradient(90deg,transparent,#d7b57a)}.rule:after{transform:rotate(180deg)}
+.date{font:700 18px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.13em;margin:0;color:#fff1d6}
+.venue{font-size:30px;font-weight:500;margin:9px 0 0;color:#e7c995}
+.right{position:relative;overflow:hidden;border-left:1px solid #d1ae72;background:#201d28}
+.right img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
+.right:after{content:"";position:absolute;inset:0;border-left:7px solid #ad7d42;box-shadow:inset 0 0 0 10px #38233366;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="left">
+    <p class="ganesh" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+    <p class="kicker">THE WEDDING OF</p>
+    <h1><span>Mansi</span><i>&amp;</i><span>Sandeep</span></h1>
+    <div class="rule" aria-hidden="true">✦</div>
+    <p class="date">12 DECEMBER 2026 · FARIDABAD</p>
+    <p class="venue">Khatir Grand</p>
+  </div>
+  <div class="right"><img src="palace-miniature.webp" alt=""></div>
+</div>
+</body>
+</html>
